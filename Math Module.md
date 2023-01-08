@@ -4,7 +4,7 @@
 from Technology import math
 ```
 
-## Function
+# Function
 
 This module is used for mathematical algorithms
 
