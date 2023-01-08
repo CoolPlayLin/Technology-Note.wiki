@@ -27,9 +27,9 @@ This class is used to generate a dictionary of Caesar passwords
 - Self_String: Enter your own custom string to generate a dictionary.
 
 **FAQ**
-1. When Self_String is enabled, the bool types of Uppercase, Lowercase, and Number will be ignored, and the dictionary will be generated directly using Self_String for the value, so the three ignored data set at this time will be invalid
-2. The offset parameter cannot exceed the number of strings to be generated as a dictionary, otherwise it will self-explode
-3. You cannot set Uppercase, Lowercase and Number at the same time without setting Self_String, that is, there is no string to generate, otherwise it will explode.
+- When Self_String is enabled, the bool types of Uppercase, Lowercase, and Number will be ignored, and the dictionary will be generated directly using Self_String for the value, so the three ignored data set at this time will be invalid
+- The offset parameter cannot exceed the number of strings to be generated as a dictionary, otherwise it will self-explode
+- You cannot set Uppercase, Lowercase and Number at the same time without setting Self_String, that is, there is no string to generate, otherwise it will explode.
 
 ## Encrypt
 
