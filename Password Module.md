@@ -35,12 +35,12 @@ This class is used to generate a dictionary of Caesar passwords
 
 This class is used to encrypt plaintext
 
-### Caesar
+### Substitution
 ```
-Caesar(self, Text:str, Dictionary:dict, Mode="Strict", Add_Ignore=True) -> str
+Substitution(self, Text:str, Dictionary:dict, Mode="Strict", Add_Ignore=True) -> str
 ```
 
-This function can encrypt the name using the Caesar password, but do not use this password to show that Caesar is no longer secure
+This function can encrypt the name using the Substitution password
 
 **Parameter_Role**
 - Text: Text that needs to be encrypted
